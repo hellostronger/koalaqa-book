@@ -1,0 +1,14 @@
+{
+  "name": "koalaqa-book",
+  "version": "1.0.0",
+  "description": "KoalaQA 源码解析 — AI 驱动的智能售后问答平台深度剖析",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
